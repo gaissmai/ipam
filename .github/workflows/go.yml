@@ -24,7 +24,7 @@ jobs:
           # Disable credential persisting for enhanced security
           persist-credentials: false
 
-      - uses: actions/setup-go@v6
+      - uses: actions/setup-go@v7
         with:
           go-version-file: go.mod
           cache: true   # Enable build caching for faster test execution
@@ -39,7 +39,7 @@ jobs:
         with:
           persist-credentials: false
 
-      - uses: actions/setup-go@v6
+      - uses: actions/setup-go@v7
         with:
           go-version-file: go.mod
           cache: false   # golangci-lint-action handles its own caching
